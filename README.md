@@ -22,7 +22,6 @@ Web フロントエンドとバイナリセキュリティが好きな、東京�
 | [pastraQ](https://github.com/ACF37/pastraQ) | traQ を「20年前の匿名掲示板」として読み書きする非公式クライアント（React / Vite / OAuth PKCE） |
 | [workshop-wizard-demo](https://github.com/ACF37/workshop-wizard-demo) | 講習会運営の暗黙知を「実行可能な手順書」にするウィザードのデモ（Go / Vue） |
 | [pwn-lecture](https://github.com/ACF37/pwn-lecture) | pwn 入門講習の演習問題（スタック・ROP など） |
-| [umanocopia](https://github.com/ACF37/umanocopia) | 部内通貨によるランキングサービス（Nuxt） |
 | [traP-tier-maker](https://github.com/ACF37/traP-tier-maker) | traP 向けのティア表メーカー（Vue） |
 
 ほかに、CTF 班の運営 bot や ISUCON などの競技にも取り組んでいます。
